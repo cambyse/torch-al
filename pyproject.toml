@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "torch-al"
+version = "0.1.0"
+description = "Augmented Lagrangian optimizer for PyTorch with equality/inequality constraints"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "BSD-3-Clause"}
+authors = [{name="Your Name", email="you@example.com"}]
+dependencies = ["torch>=1.12"]
+keywords = ["pytorch", "optimizer", "augmented-lagrangian", "constraints"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: BSD License",
+  "Operating System :: OS Independent",
+  "Framework :: PyTorch",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourname/torch-al"
+Issues = "https://github.com/yourname/torch-al/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["torch_al", "torch_al.optim"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
